@@ -1,3 +1,4 @@
 git commit -m
 second 我是男生，漂亮的男生
 我是女生，漂亮的女生
+second 我不是人
