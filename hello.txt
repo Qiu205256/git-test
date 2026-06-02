@@ -1,2 +1,2 @@
 git commit -m
-second 
+second 我不是人
